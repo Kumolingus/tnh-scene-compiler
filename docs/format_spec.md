@@ -350,8 +350,8 @@ I'm not panicking.
 
 `spoken` is the default medium. It is legal but redundant to write explicitly.
 
-When the speaker is `PLAYER`, `(text)` compiles to `$ send_text(interfaces.phone.Chat, "...")` -- `interfaces.phone.Chat` is the conversation the last
-`[[phone open <Character>]]` put on screen. For any other character, it compiles to `$ receive_text(<Character>, "...")`.
+When the speaker is `PLAYER`, `(text)` compiles to `$ send_text(interfaces.phone.Chat, "...", scripted = True)` -- `interfaces.phone.Chat` is the conversation the last
+`[[phone open <Character>]]` put on screen, and `scripted` tells the game the scene writes the answer itself. For any other character, it compiles to `$ receive_text(<Character>, "...")`.
 
 ---
 

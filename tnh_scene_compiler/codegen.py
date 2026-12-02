@@ -1139,10 +1139,13 @@ def _emit_dialogue(
         # otherwise). ``interfaces.phone.Chat`` is the conversation
         # ``open_texts`` put on screen (``interfaces/phone/main.rpy``); TNH
         # 0.9c.beta.17 kept it in the store as ``phone_Chat``, 0.9b as
-        # ``current_phone_Chat``.
+        # ``current_phone_Chat``. ``scripted = True`` (TNH 0.9c,
+        # ``core/phone/texts.py``) records a line whose answer the scene
+        # writes itself: without it the game treats the text as one the
+        # player typed, has the chat answer it and may start an event.
         if companion == "Player":
             output.append(
-                f"{indent}$ send_text(interfaces.phone.Chat, \"{text}\")",
+                f"{indent}$ send_text(interfaces.phone.Chat, \"{text}\", scripted = True)",
             )
         else:
             output.append(

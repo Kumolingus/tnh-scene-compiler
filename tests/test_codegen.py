@@ -622,7 +622,9 @@ def test_codegen_text_medium_emits_send_text_for_player(allowlists: Allowlists) 
     # The conversation open_texts put on screen: TNH 0.9c.beta.28 keeps it in
     # the interfaces.phone store (interfaces/phone/main.rpy); the store name
     # phone_Chat (0.9c.beta.17) and current_phone_Chat (0.9b) raise NameError.
-    assert "$ send_text(interfaces.phone.Chat, \"I'm here.\")" in output
+    # scripted (TNH 0.9c, core/phone/texts.py): the scene writes the answer,
+    # so the game must not answer the line itself.
+    assert "$ send_text(interfaces.phone.Chat, \"I'm here.\", scripted = True)" in output
     assert "phone_Chat" not in output
 
 

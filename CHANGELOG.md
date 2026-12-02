@@ -34,7 +34,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   the location itself and no `location` keyword, and the store names
   `phone_Chat` and `large_stat` (and the other tiers) are gone. They now
   compile to `set_the_scene(get_location("<location_id>"), …)`,
-  `send_text(interfaces.phone.Chat, …)` and `LARGE_STAT`.
+  `send_text(interfaces.phone.Chat, …, scripted = True)` and `LARGE_STAT`.
+  `scripted` tells TNH 0.9c that the scene writes the answer: without it the
+  game took the line for one the player typed, could answer it on its own and
+  start an event on it.
 - **Conditions use TNH 0.9c.beta.28's names.** beta.28 renamed
   `are_Characters_friends` to `are_friends`, `get_Characters_opinion` to
   `get_friendship`, `seen_Player_recently` to `has_seen_Player_recently`, and
