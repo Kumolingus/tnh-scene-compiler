@@ -1,6 +1,6 @@
 character: JeanGrey
 source: TNH + Mod
-generated_at: '2026-07-25'
+generated_at: '2026-12-02'
 values:
 - name: activity_invite
   source_file: game/characters/JeanGrey/definitions/features.rpy
@@ -38,33 +38,36 @@ values:
 - name: mediation
   source_file: game/characters/JeanGrey/definitions/features.rpy
   source_line: 15
-- name: pool_party
+- name: poker
   source_file: game/characters/JeanGrey/definitions/features.rpy
   source_line: 16
-- name: relationship
+- name: pool_party
   source_file: game/characters/JeanGrey/definitions/features.rpy
   source_line: 17
-- name: showering
+- name: relationship
   source_file: game/characters/JeanGrey/definitions/features.rpy
   source_line: 18
-- name: sleepover
+- name: showering
   source_file: game/characters/JeanGrey/definitions/features.rpy
   source_line: 19
-- name: summon
+- name: sleepover
   source_file: game/characters/JeanGrey/definitions/features.rpy
   source_line: 20
-- name: texting
+- name: summon
   source_file: game/characters/JeanGrey/definitions/features.rpy
   source_line: 21
-- name: texting_group
+- name: texting
   source_file: game/characters/JeanGrey/definitions/features.rpy
   source_line: 22
-- name: trivia_classroom_help
+- name: texting_group
   source_file: game/characters/JeanGrey/definitions/features.rpy
   source_line: 23
-- name: trust
+- name: trivia_classroom_help
   source_file: game/characters/JeanGrey/definitions/features.rpy
   source_line: 24
-- name: wardrobe
+- name: trust
   source_file: game/characters/JeanGrey/definitions/features.rpy
   source_line: 25
+- name: wardrobe
+  source_file: game/characters/JeanGrey/definitions/features.rpy
+  source_line: 26

@@ -1,84 +1,93 @@
 source: TNH + Mod
-generated_at: '2026-11-14'
+generated_at: '2026-12-02'
 values:
 - name: accepted_hug
   source_file: game/characters/LauraKinney/interactions/flirting.rpy
-  source_line: 261
+  source_line: 241
 - name: agreed_to_polyamory
   source_file: game/characters/JeanGrey/events/relationship/boyfriend.rpy
-  source_line: 542
+  source_line: 554
 - name: anal
   source_file: game/characters/JeanGrey/events/sandbox/random/flirting.rpy
   source_line: 56
 - name: anal_creampie
   source_file: game/characters/JeanGrey/interactions/sex/dirty_talk.rpy
-  source_line: 1909
+  source_line: 1654
 - name: angry_response
   source_file: game/core/dates/invitations.py
-  source_line: 41
+  source_line: 46
+- name: answered_attention
+  source_file: game/core/friendships/attention.py
+  source_line: 422
 - name: anus_penetrated
   source_file: game/characters/LauraKinney/interactions/sex/reactions/anal.rpy
-  source_line: 9
+  source_line: 7
+- name: asked_for_more_hugs
+  source_file: game/characters/JeanGrey/interactions/flirting.rpy
+  source_line: 335
 - name: asked_if_hair_dyed
   source_file: game/characters/Rogue/interactions/compliments.rpy
-  source_line: 18
+  source_line: 19
 - name: asked_on_date
   source_file: game/characters/JeanGrey/events/relationship/asked_on_date.rpy
   source_line: 295
 - name: asked_to_be_breeding
   source_file: game/characters/JeanGrey/interactions/quirks/breeding/change.rpy
-  source_line: 28
+  source_line: 23
 - name: asked_to_be_dominant
   source_file: game/characters/JeanGrey/interactions/quirks/dominant.rpy
-  source_line: 33
+  source_line: 28
 - name: asked_to_be_masochistic
   source_file: game/characters/Rogue/interactions/quirks/masochistic.rpy
-  source_line: 32
+  source_line: 26
 - name: asked_to_be_protective
   source_file: game/characters/LauraKinney/interactions/quirks/protective.rpy
-  source_line: 34
+  source_line: 31
 - name: asked_to_be_siblings
   source_file: game/characters/JeanGrey/interactions/quirks/siblings.rpy
-  source_line: 26
+  source_line: 22
 - name: asked_to_be_submissive
   source_file: game/characters/Rogue/interactions/quirks/submissive.rpy
-  source_line: 24
+  source_line: 22
 - name: asked_to_not_be_breeding
   source_file: game/characters/JeanGrey/interactions/quirks/breeding/change.rpy
-  source_line: 94
+  source_line: 84
 - name: asked_to_not_be_dominant
   source_file: game/characters/JeanGrey/interactions/quirks/dominant.rpy
-  source_line: 67
+  source_line: 55
 - name: asked_to_not_be_masochistic
   source_file: game/characters/Rogue/interactions/quirks/masochistic.rpy
-  source_line: 73
+  source_line: 60
 - name: asked_to_not_be_protective
   source_file: game/characters/LauraKinney/interactions/quirks/protective.rpy
-  source_line: 79
+  source_line: 71
 - name: asked_to_not_be_siblings
   source_file: game/characters/JeanGrey/interactions/quirks/siblings.rpy
-  source_line: 91
+  source_line: 76
 - name: asked_to_not_be_submissive
   source_file: game/characters/Rogue/interactions/quirks/submissive.rpy
-  source_line: 53
+  source_line: 46
 - name: ass_to_mouth
   source_file: game/core/sex/actions.py
-  source_line: 177
+  source_line: 188
 - name: attended_class
   source_file: game/characters/JeanGrey/events/sandbox/special/exam_reward.rpy
   source_line: 50
 - name: attended_class_with_Player
-  source_file: game/characters/JeanGrey/events/sandbox/random/texting.rpy
-  source_line: 398
+  source_file: game/characters/JeanGrey/interactions/trivia.rpy
+  source_line: 372
+- name: bitter
+  source_file: game/events/ch1/s3_finale.rpy
+  source_line: 946
 - name: Bitter
   source_file: game/events/ch1/s4_finale.rpy
-  source_line: 892
+  source_line: 894
 - name: blowjob
   source_file: game/characters/JeanGrey/events/sandbox/random/sexting.rpy
-  source_line: 685
+  source_line: 753
 - name: bought_JeanGrey.events.some_snacks
   source_file: game/characters/JeanGrey/events/optional/ch1/s3/exam_freakout.rpy
-  source_line: 243
+  source_line: 245
 - name: bought_skill_mutant
   source_file: game/definitions/achievements.rpy
   source_line: 100
@@ -96,7 +105,7 @@ values:
   source_line: 3
 - name: breeding_talk
   source_file: game/characters/LauraKinney/interactions/sex/dirty_talk.rpy
-  source_line: 143
+  source_line: 129
 - name: called_big_sis
   source_file: game/characters/JeanGrey/events/relationship/enjoying.rpy
   source_line: 173
@@ -108,13 +117,13 @@ values:
   source_line: 4
 - name: ch1.s1.finale.1A
   source_file: game/events/ch1/s1_finale.rpy
-  source_line: 828
+  source_line: 826
 - name: ch1.s1.finale.1B
   source_file: game/events/ch1/s1_finale.rpy
-  source_line: 832
+  source_line: 830
 - name: ch1.s1.finale.debrief
   source_file: game/events/ch1/s1_finale.rpy
-  source_line: 1022
+  source_line: 1020
 - name: ch1.s2.finale.1A
   source_file: game/events/ch1/s2_finale.rpy
   source_line: 583
@@ -126,13 +135,13 @@ values:
   source_line: 591
 - name: ch1.s3.finale.1A
   source_file: game/events/ch1/s3_finale.rpy
-  source_line: 743
+  source_line: 737
 - name: ch1.s3.finale.1B
   source_file: game/events/ch1/s3_finale.rpy
-  source_line: 747
+  source_line: 741
 - name: ch1.s3.finale.1C
   source_file: game/events/ch1/s3_finale.rpy
-  source_line: 751
+  source_line: 745
 - name: ch1.s3.finale.angry_at_protesters
   source_file: game/characters/JeanGrey/events/sandbox/training/ch1/s4/first_training_session.rpy
   source_line: 98
@@ -147,34 +156,34 @@ values:
   source_line: 404
 - name: ch1.s3.finale.ripped_door
   source_file: game/events/ch1/s3_finale.rpy
-  source_line: 1357
+  source_line: 1351
 - name: ch1.s3.finale.scared
   source_file: game/characters/JeanGrey/events/sandbox/training/ch1/s4/first_training_session.rpy
   source_line: 120
 - name: ch1.s3.finale.yelled_at
   source_file: game/events/ch1/s3_finale.rpy
-  source_line: 1670
+  source_line: 1664
 - name: ch1.s4.finale.1A
   source_file: game/events/ch1/s4_finale.rpy
-  source_line: 2084
+  source_line: 2086
 - name: ch1.s4.finale.1B
   source_file: game/events/ch1/s4_finale.rpy
-  source_line: 2088
+  source_line: 2090
 - name: ch1.s4.finale.1C
   source_file: game/events/ch1/s4_finale.rpy
-  source_line: 2092
+  source_line: 2094
 - name: ch1.s4.finale.kissed_Player
   source_file: game/events/ch1/s4_finale.rpy
-  source_line: 3030
+  source_line: 3032
 - name: changed_name
   source_file: game/characters/LauraKinney/interactions/names.rpy
   source_line: 113
 - name: changed_name_to_Anna
   source_file: game/characters/Rogue/events/sandbox/dates/first_date.rpy
-  source_line: 920
+  source_line: 949
 - name: changed_name_to_Anna_Marie
   source_file: game/characters/Rogue/events/sandbox/dates/first_date.rpy
-  source_line: 925
+  source_line: 954
 - name: changed_name_to_Laura
   source_file: game/characters/LauraKinney/interactions/names.rpy
   source_line: 38
@@ -186,7 +195,10 @@ values:
   source_line: 13
 - name: changed_petname
   source_file: game/core/characters/petnames.rpy
-  source_line: 61
+  source_line: 65
+- name: changed_petname_to_babe
+  source_file: game/characters/LauraKinney/interactions/petnames/babe.rpy
+  source_line: 29
 - name: changed_petname_to_big_sis
   source_file: game/characters/JeanGrey/interactions/petnames/sis.rpy
   source_line: 63
@@ -198,7 +210,10 @@ values:
   source_line: 62
 - name: changed_Player_petname
   source_file: game/core/characters/petnames.rpy
-  source_line: 59
+  source_line: 63
+- name: changed_Player_petname_to_babe
+  source_file: game/characters/LauraKinney/interactions/petnames/babe.rpy
+  source_line: 29
 - name: changed_Player_petname_to_bro
   source_file: game/characters/JeanGrey/interactions/petnames/bro.rpy
   source_line: 62
@@ -210,16 +225,16 @@ values:
   source_line: 64
 - name: cheating_aftermath_decline
   source_file: game/characters/JeanGrey/events/relationship/cheating/aftermath.rpy
-  source_line: 137
+  source_line: 68
 - name: cheating_aftermath_delay
   source_file: game/characters/JeanGrey/events/relationship/cheating/aftermath.rpy
-  source_line: 81
+  source_line: 101
 - name: cheating_aftermath_Kurt_informed_Player
   source_file: game/characters/KurtWagner/interactions/texting.rpy
-  source_line: 31
+  source_line: 33
 - name: choke
   source_file: game/characters/JeanGrey/interactions/sex/reactions/choke.rpy
-  source_line: 44
+  source_line: 40
 - name: classroom_trivia
   source_file: game/modules/trivia/classroom.rpy
   source_line: 6
@@ -244,27 +259,30 @@ values:
 - name: combat_victory
   source_file: game/core/combat/mechanics.rpy
   source_line: 88
+- name: company_tension
+  source_file: game/core/friendships/company.py
+  source_line: 51
 - name: cooked_fried_chicken_and_biscuits
   source_file: game/characters/Rogue/events/sandbox/dates/kitchen/fried_chicken_and_biscuits.rpy
-  source_line: 4
+  source_line: 8
 - name: cooked_group_meal
   source_file: game/core/characters/companions.py
-  source_line: 676
+  source_line: 708
 - name: cooked_homemade_pizza
   source_file: game/characters/JeanGrey/events/sandbox/dates/kitchen/homemade_pizza.rpy
-  source_line: 12
+  source_line: 7
 - name: cooked_seafood_pasta
   source_file: game/characters/JeanGrey/events/sandbox/dates/kitchen/seafood_pasta.rpy
-  source_line: 4
+  source_line: 13
 - name: cooked_spaghetti_and_meatballs
   source_file: game/characters/LauraKinney/events/sandbox/dates/kitchen/spaghetti_and_meatballs.rpy
-  source_line: 98
+  source_line: 89
 - name: cooked_steak_and_potatoes
   source_file: game/characters/LauraKinney/events/sandbox/dates/kitchen/steak_and_potatoes.rpy
-  source_line: 4
+  source_line: 18
 - name: creampie
   source_file: game/characters/JeanGrey/events/sandbox/dates/kitchen/breakfast_for_dinner.rpy
-  source_line: 69
+  source_line: 64
 - name: cuddled_with_Player_naked
   source_file: game/events/ch1/s2_finale.rpy
   source_line: 799
@@ -276,7 +294,7 @@ values:
   source_line: 7
 - name: cum_in_mouth
   source_file: game/characters/JeanGrey/events/sandbox/special/exam_reward.rpy
-  source_line: 274
+  source_line: 275
 - name: cumshot_belly
   source_file: game/characters/JeanGrey/events/relationship/first_sex.rpy
   source_line: 596
@@ -288,16 +306,19 @@ values:
   source_line: 176
 - name: date_kitchen
   source_file: game/characters/JeanGrey/events/sandbox/dates/kitchen/homemade_pizza.rpy
-  source_line: 107
+  source_line: 86
 - name: day_three.afternoon_class
   source_file: game/events/ch1/day_three.rpy
-  source_line: 356
+  source_line: 360
 - name: day_three.spectate
   source_file: game/events/ch1/day_three.rpy
-  source_line: 377
+  source_line: 381
 - name: day_three.take_shower
   source_file: game/events/ch1/day_three.rpy
-  source_line: 395
+  source_line: 399
+- name: day_three.wiped_out
+  source_file: game/events/ch1/day_three.rpy
+  source_line: 685
 - name: day_two.afternoon_class
   source_file: game/events/ch1/day_two.rpy
   source_line: 312
@@ -309,7 +330,7 @@ values:
   source_line: 351
 - name: day_two.train
   source_file: game/events/ch1/day_three.rpy
-  source_line: 432
+  source_line: 436
 - name: deepthroat
   source_file: game/characters/JeanGrey/events/sandbox/sex/deepthroat.rpy
   source_line: 5
@@ -321,16 +342,16 @@ values:
   source_line: 117
 - name: determined
   source_file: game/events/ch1/s3_finale.rpy
-  source_line: 952
+  source_line: 946
 - name: Determined
   source_file: game/events/ch1/s4_finale.rpy
-  source_line: 892
+  source_line: 894
 - name: dildo_ass
   source_file: game/characters/Rogue/interactions/sex/reactions/anal.rpy
-  source_line: 44
+  source_line: 42
 - name: dildo_pussy
   source_file: game/characters/Rogue/interactions/sex/reactions/self_dildo_pussy.rpy
-  source_line: 10
+  source_line: 8
 - name: discussed_breeding
   source_file: game/characters/JeanGrey/interactions/quirks/breeding/debrief.rpy
   source_line: 50
@@ -342,7 +363,7 @@ values:
   source_line: 6
 - name: discussed_quirks
   source_file: game/core/relationships/mechanics.rpy
-  source_line: 82
+  source_line: 66
 - name: disrespected_Farouk
   source_file: game/events/prologue/prologue.rpy
   source_line: 460
@@ -351,25 +372,31 @@ values:
   source_line: 186
 - name: double_penetrate
   source_file: game/core/sex/utilities.py
-  source_line: 378
+  source_line: 403
 - name: drank_coffee
   source_file: game/locations/XavierSchool/Kitchen/location.rpy
-  source_line: 90
+  source_line: 91
 - name: eat_ass
   source_file: game/characters/LauraKinney/events/sandbox/random/flirting.rpy
   source_line: 66
 - name: eat_pussy
   source_file: game/characters/LauraKinney/events/sandbox/random/flirting.rpy
   source_line: 66
+- name: entered_dark_room
+  source_file: game/core/behavior/rooms.py
+  source_line: 71
 - name: exercised_with_Player
   source_file: game/characters/JeanGrey/events/sandbox/random/texting.rpy
-  source_line: 440
+  source_line: 422
+- name: fidelity_guard
+  source_file: game/core/friendships/cheating.py
+  source_line: 130
 - name: finger_ass
   source_file: game/characters/LauraKinney/interactions/sex/narrations/initiations/finger_ass.rpy
   source_line: 7
 - name: finger_pussy
   source_file: game/characters/LauraKinney/interactions/sex/reactions/finger_pussy.rpy
-  source_line: 5
+  source_line: 6
 - name: flirt_bonus
   source_file: game/core/relationships/flirting.py
   source_line: 45
@@ -380,23 +407,23 @@ values:
   source_file: game/core/relationships/flirting.py
   source_line: 69
 - name: flirted_with
-  source_file: game/core/friendships/intimacy.py
-  source_line: 98
+  source_file: game/characters/JeanGrey/interactions/attention.rpy
+  source_line: 80
 - name: flirted_with_dirty_talk
   source_file: game/core/relationships/prompts/dirty_talk.rpy
-  source_line: 30
+  source_line: 32
 - name: flirted_with_in_public
   source_file: game/core/relationships/flirting.py
   source_line: 67
 - name: flirted_with_Player
   source_file: game/core/events/random.py
-  source_line: 72
+  source_line: 78
 - name: fondle_balls
   source_file: game/characters/JeanGrey/interactions/sex/narrations/continuations/fondle_balls.rpy
   source_line: 9
 - name: footjob
   source_file: game/characters/JeanGrey/interactions/sex/dirty_talk.rpy
-  source_line: 1269
+  source_line: 1102
 - name: french_kiss
   source_file: game/core/sex/narrations/continuations/makeout.rpy
   source_line: 57
@@ -432,10 +459,10 @@ values:
   source_line: 759
 - name: grab_ass
   source_file: game/characters/Rogue/interactions/sex/reactions/grab_ass.rpy
-  source_line: 11
+  source_line: 9
 - name: grab_ass_over_clothes
   source_file: game/characters/Rogue/interactions/sex/reactions/grab_ass.rpy
-  source_line: 10
+  source_line: 8
 - name: grind_ass
   source_file: game/characters/Rogue/events/sandbox/random/flirting.rpy
   source_line: 83
@@ -444,64 +471,64 @@ values:
   source_line: 83
 - name: group_hookup
   source_file: game/core/sex/request.py
-  source_line: 150
+  source_line: 140
 - name: group_sleepover
   source_file: game/core/behavior/sleeping/sleeping.rpy
-  source_line: 130
+  source_line: 136
 - name: guitar_practice
   source_file: game/modules/guitar/guitar.rpy
   source_line: 13
 - name: guitar_serenade
   source_file: game/characters/JeanGrey/interactions/guitar_serenade.rpy
-  source_line: 453
+  source_line: 456
 - name: had_mall_dessert
   source_file: game/characters/LauraKinney/events/sandbox/dates/mall/mall.rpy
-  source_line: 76
+  source_line: 72
 - name: handjob
-  source_file: game/characters/JeanGrey/interactions/sex/narrations/continuations/handjob.rpy
-  source_line: 10
+  source_file: game/characters/JeanGrey/events/sandbox/dates/sex.rpy
+  source_line: 181
 - name: headpat
   source_file: game/characters/JeanGrey/interactions/flirting.rpy
-  source_line: 831
+  source_line: 835
 - name: hookup
   source_file: game/characters/JeanGrey/events/sandbox/random/sexting.rpy
-  source_line: 450
+  source_line: 472
 - name: horny
   source_file: game/core/characters/npcs.py
-  source_line: 133
+  source_line: 138
 - name: hug
   source_file: game/characters/JeanGrey/events/optional/ch1/s2/exam_freakout.rpy
   source_line: 287
 - name: hung_out_at_barbecue_with_Player
   source_file: game/characters/LauraKinney/events/sandbox/social/barbecue/decision.rpy
-  source_line: 11
+  source_line: 10
 - name: hung_out_at_pool_party_with_Player
   source_file: game/characters/LauraKinney/events/sandbox/social/pool_party/decision.rpy
-  source_line: 25
+  source_line: 21
 - name: initiated_dirty_talk
   source_file: game/core/sex/dialogue.py
-  source_line: 135
+  source_line: 161
 - name: intimate_in_company
   source_file: game/core/friendships/intimacy.py
-  source_line: 104
+  source_line: 109
+- name: jealousy_dismissed
+  source_file: game/core/friendships/company.py
+  source_line: 37
 - name: JeanGrey.events.cheating_aftermath
   source_file: game/characters/JeanGrey/events/relationship/cheating/aftermath.rpy
-  source_line: 323
+  source_line: 271
 - name: jumpscared_Player
   source_file: game/events/ch1/day_two.rpy
   source_line: 795
 - name: kiss
   source_file: game/characters/JeanGrey/events/sandbox/dates/date.rpy
-  source_line: 355
-- name: LauraKinney.events.cheating_aftermath
-  source_file: game/characters/LauraKinney/events/relationship/cheating/aftermath.rpy
-  source_line: 215
+  source_line: 321
 - name: leaderboard_chatting
-  source_file: game/core/events/random.rpy
-  source_line: 19
+  source_file: game/core/leaderboard/random.rpy
+  source_line: 5
 - name: lick_cock
   source_file: game/characters/JeanGrey/events/sandbox/special/exam_reward.rpy
-  source_line: 197
+  source_line: 198
 - name: likes_to_draw
   source_file: game/events/ch1/day_two.rpy
   source_line: 482
@@ -516,55 +543,58 @@ values:
   source_line: 138
 - name: maintained_perfect_GPA
   source_file: game/definitions/achievements.rpy
-  source_line: 819
+  source_line: 832
 - name: makeout
   source_file: game/characters/LauraKinney/interactions/sex/reactions/makeout.rpy
-  source_line: 5
+  source_line: 6
 - name: masturbated
   source_file: game/core/time/resets.py
-  source_line: 102
+  source_line: 103
 - name: met
-  source_file: game/core/relationships/mechanics.rpy
-  source_line: 53
+  source_file: game/events/ch1/day_one.rpy
+  source_line: 1242
 - name: missionary
   source_file: game/characters/JeanGrey/interactions/quirks/breeding/hookup.rpy
-  source_line: 446
+  source_line: 450
 - name: mouth_penetrated
   source_file: game/characters/JeanGrey/interactions/sex/reactions/blowjob.rpy
-  source_line: 14
+  source_line: 12
 - name: movie_night_with_Player
   source_file: game/characters/LauraKinney/events/sandbox/dates/first_date.rpy
-  source_line: 492
+  source_line: 508
 - name: optional_Event
   source_file: game/characters/JeanGrey/events/optional/ch1/s1/exam_freakout.rpy
   source_line: 11
 - name: ordered_for_Player_on_first_date
   source_file: game/characters/JeanGrey/events/sandbox/dates/first_date.rpy
-  source_line: 522
+  source_line: 525
 - name: orgasmed
   source_file: game/characters/JeanGrey/interactions/remote_vibrator.rpy
   source_line: 8
 - name: orgasmed_with_Player
   source_file: game/characters/JeanGrey/events/sandbox/random/sexting.rpy
-  source_line: 139
+  source_line: 145
 - name: paizuri
   source_file: game/characters/LauraKinney/interactions/sex/narrations/initiations/paizuri.rpy
   source_line: 16
+- name: party_moment
+  source_file: game/core/behavior/party.py
+  source_line: 145
 - name: pet_hair
   source_file: game/characters/Rogue/interactions/flirting.rpy
-  source_line: 764
+  source_line: 727
 - name: pinch_nipples
   source_file: game/characters/Rogue/interactions/sex/reactions/pinch_nipples.rpy
   source_line: 13
 - name: Player_accepted_breeding
   source_file: game/characters/LauraKinney/interactions/quirks/breeding/debrief.rpy
-  source_line: 253
+  source_line: 259
 - name: Player_appreciated_research_effort
   source_file: game/characters/LauraKinney/events/sandbox/special/the_small_things.rpy
   source_line: 77
 - name: Player_broke_down
   source_file: game/events/ch1/day_three.rpy
-  source_line: 740
+  source_line: 759
 - name: Player_called_her_beautiful
   source_file: game/events/ch1/day_three.rpy
   source_line: 78
@@ -579,28 +609,28 @@ values:
   source_line: 77
 - name: Player_gave_reassuring_smile
   source_file: game/events/ch1/day_one.rpy
-  source_line: 744
+  source_line: 747
 - name: Player_happy_to_help
   source_file: game/characters/JeanGrey/events/seasonal/ch1/s1/back_from_mission.rpy
-  source_line: 94
+  source_line: 95
 - name: Player_ignored_text
   source_file: game/core/phone/mechanics.py
-  source_line: 309
+  source_line: 358
 - name: Player_impressed_her
   source_file: game/events/ch1/day_three.rpy
-  source_line: 494
+  source_line: 498
 - name: Player_initiated_relationship_talk
   source_file: game/characters/Rogue/events/relationship/boyfriend.rpy
-  source_line: 72
+  source_line: 77
 - name: Player_is_worried_about_being_a_mutant
   source_file: game/characters/JeanGrey/events/relationship/asked_on_date.rpy
   source_line: 77
 - name: Player_rejected_date
   source_file: game/characters/JeanGrey/events/sandbox/idle/date.rpy
-  source_line: 82
+  source_line: 20
 - name: Player_rejected_knock
   source_file: game/core/locations/wandering.py
-  source_line: 102
+  source_line: 97
 - name: Player_rejected_studying
   source_file: game/characters/JeanGrey/deprecated/chatting.rpy
   source_line: 78
@@ -609,19 +639,31 @@ values:
   source_line: 45
 - name: Player_told_to_ask_to_kiss
   source_file: game/characters/LauraKinney/events/sandbox/dates/first_date.rpy
-  source_line: 827
+  source_line: 843
 - name: Player_turned_down_breeding
   source_file: game/characters/LauraKinney/interactions/quirks/breeding/debrief.rpy
-  source_line: 278
+  source_line: 284
 - name: Player_wants_excuse_to_spend_time_together
   source_file: game/characters/JeanGrey/events/seasonal/ch1/s1/back_from_mission.rpy
-  source_line: 103
+  source_line: 104
 - name: plays_guitar
   source_file: game/characters/Rogue/events/sandbox/special/guitar_lesson_mishap.rpy
-  source_line: 179
+  source_line: 186
+- name: poker
+  source_file: game/core/minigames/poker/mechanics.rpy
+  source_line: 49
+- name: poker_lose
+  source_file: game/core/minigames/poker/mechanics.rpy
+  source_line: 64
+- name: poker_win
+  source_file: game/core/minigames/poker/mechanics.rpy
+  source_line: 62
+- name: promised_time
+  source_file: game/core/friendships/attention.py
+  source_line: 362
 - name: prone_blowjob
   source_file: game/characters/JeanGrey/interactions/quirks/breeding/hookup.rpy
-  source_line: 346
+  source_line: 350
 - name: psychic_headache_respected_boundaries
   source_file: game/characters/JeanGrey/events/sandbox/special/psychic_headache.rpy
   source_line: 136
@@ -631,6 +673,9 @@ values:
 - name: pubes_started_growing_back
   source_file: game/core/autojobs/maintenance.py
   source_line: 30
+- name: raised_topic
+  source_file: game/core/routines/socialize/socialize.rpy
+  source_line: 16
 - name: ran_into_LauraKinney
   source_file: game/events/ch1/day_two.rpy
   source_line: 244
@@ -642,40 +687,37 @@ values:
   source_line: 135
 - name: rejected_ch1_s4_crafty
   source_file: game/characters/JeanGrey/events/optional/ch1/s4/crafty.rpy
-  source_line: 47
+  source_line: 18
 - name: rejected_date_invite
   source_file: game/characters/JeanGrey/events/sandbox/dates/first_date.rpy
-  source_line: 19
+  source_line: 22
 - name: rejected_knock_on_door
   source_file: game/characters/JeanGrey/events/sandbox/random/sexting.rpy
-  source_line: 906
+  source_line: 995
 - name: rejected_Player_knocking
   source_file: game/core/locations/rooms.rpy
   source_line: 60
 - name: rejected_talk_late
   source_file: game/interfaces/phone/blah.rpy
-  source_line: 226
+  source_line: 278
 - name: rejected_training
   source_file: game/characters/LauraKinney/events/sandbox/training/ch1/s2/first_training_session.rpy
   source_line: 22
 - name: reluctant
   source_file: game/events/ch1/s3_finale.rpy
-  source_line: 952
+  source_line: 946
 - name: Reluctant
   source_file: game/events/ch1/s4_finale.rpy
-  source_line: 892
+  source_line: 894
 - name: reverse_cowgirl
   source_file: game/characters/LauraKinney/events/sandbox/special/new_positions.rpy
   source_line: 177
 - name: Rogue.events.cheating_aftermath
   source_file: game/characters/Rogue/events/relationship/cheating/aftermath.rpy
-  source_line: 246
-- name: Rogue.events.therapeutic_titfuck.1A
-  source_file: game/characters/Rogue/events/sandbox/special/therapeutic_titfuck.rpy
-  source_line: 235
+  source_line: 264
 - name: Rogue.events.therapeutic_titfuck.2A
   source_file: game/characters/Rogue/events/sandbox/special/therapeutic_titfuck.rpy
-  source_line: 516
+  source_line: 519
 - name: said_no_to_ch1_s4_crafty
   source_file: game/characters/JeanGrey/events/optional/ch1/s4/crafty.rpy
   source_line: 17
@@ -690,55 +732,55 @@ values:
   source_line: 16
 - name: scores_sex_A
   source_file: game/core/sex/mechanics.rpy
-  source_line: 131
+  source_line: 134
 - name: scores_sex_A+
   source_file: game/core/sex/mechanics.rpy
-  source_line: 129
+  source_line: 132
 - name: scores_sex_B
   source_file: game/core/sex/mechanics.rpy
-  source_line: 133
+  source_line: 136
 - name: scores_sex_C
   source_file: game/core/sex/mechanics.rpy
-  source_line: 135
+  source_line: 138
 - name: seen_beautiful_flower
   source_file: game/characters/JeanGrey/events/sandbox/dates/first_date.rpy
-  source_line: 779
+  source_line: 782
 - name: seen_bra
   source_file: game/characters/LauraKinney/interactions/sex/undress/breasts.rpy
-  source_line: 313
+  source_line: 281
 - name: seen_breast
   source_file: game/characters/JeanGrey/clothing/reactions/bras.rpy
-  source_line: 43
+  source_line: 37
 - name: seen_cock
   source_file: game/core/relationships/mechanics.py
-  source_line: 109
+  source_line: 122
 - name: seen_fated
   source_file: game/characters/JeanGrey/events/sandbox/dates/first_date.rpy
-  source_line: 788
+  source_line: 791
 - name: seen_Player
   source_file: game/characters/JeanGrey/events/sandbox/random/sexting.rpy
-  source_line: 34
+  source_line: 7
 - name: seen_Player_naked
   source_file: game/characters/JeanGrey/events/sandbox/bedrooms/Rogue_hasnt_seen_penis.rpy
   source_line: 26
 - name: seen_pussy
   source_file: game/characters/JeanGrey/clothing/reactions/underwear.rpy
-  source_line: 27
+  source_line: 23
 - name: seen_ron_bic1
   source_file: game/characters/JeanGrey/events/sandbox/dates/cinema/ron_bic2.rpy
-  source_line: 9
+  source_line: 7
 - name: seen_underwear
   source_file: game/characters/Rogue/interactions/sex/undress/breasts.rpy
-  source_line: 265
+  source_line: 259
 - name: self_dildo_ass
   source_file: game/characters/Rogue/interactions/sex/reactions/anal.rpy
-  source_line: 45
+  source_line: 43
 - name: self_dildo_pussy
   source_file: game/characters/Rogue/interactions/sex/reactions/self_dildo_pussy.rpy
-  source_line: 11
+  source_line: 9
 - name: self_finger_ass
   source_file: game/characters/LauraKinney/interactions/sex/reactions/self_finger_ass.rpy
-  source_line: 3
+  source_line: 8
 - name: self_touch_pussy
   source_file: game/characters/LauraKinney/events/sandbox/special/sexy_study.rpy
   source_line: 144
@@ -747,10 +789,13 @@ values:
   source_line: 659
 - name: sexted_with_Player
   source_file: game/core/events/random.py
-  source_line: 311
+  source_line: 320
 - name: sexual_in_company
   source_file: game/core/friendships/intimacy.py
-  source_line: 104
+  source_line: 109
+- name: shared_quiet_moment
+  source_file: game/core/activities/conversation/moments.py
+  source_line: 40
 - name: shaved_pubes
   source_file: game/core/autojobs/maintenance.py
   source_line: 19
@@ -768,13 +813,13 @@ values:
   source_line: 4
 - name: sleepover
   source_file: game/characters/JeanGrey/events/sandbox/random/sexting.rpy
-  source_line: 325
+  source_line: 342
 - name: spank
   source_file: game/characters/LauraKinney/interactions/quirks/breeding/first_time.rpy
   source_line: 291
 - name: started_relationship
   source_file: game/characters/JeanGrey/events/relationship/boyfriend.rpy
-  source_line: 642
+  source_line: 654
 - name: strip_study
   source_file: game/characters/JeanGrey/events/sandbox/studying/strip_study.rpy
   source_line: 31
@@ -786,16 +831,19 @@ values:
   source_line: 13
 - name: suck_balls
   source_file: game/characters/JeanGrey/events/sandbox/dates/kitchen/spaghetti_and_meatballs.rpy
-  source_line: 50
+  source_line: 44
 - name: suck_nipples
   source_file: game/characters/Rogue/interactions/sex/reactions/suck_nipples.rpy
   source_line: 42
+- name: suggested_activity
+  source_file: game/core/behavior/party.py
+  source_line: 196
 - name: sunbathed
   source_file: game/core/autojobs/maintenance.py
   source_line: 65
 - name: supine_paizuri
   source_file: game/characters/Rogue/events/sandbox/special/therapeutic_titfuck.rpy
-  source_line: 221
+  source_line: 223
 - name: swallow_cum
   source_file: game/characters/JeanGrey/events/relationship/first_sex.rpy
   source_line: 619
@@ -804,10 +852,10 @@ values:
   source_line: 416
 - name: talked_with_Player
   source_file: game/core/behavior/chatting.rpy
-  source_line: 194
+  source_line: 196
 - name: tasted_cum
   source_file: game/characters/LauraKinney/interactions/sex/dirty_talk.rpy
-  source_line: 1704
+  source_line: 1496
 - name: teleported_in
   source_file: game/characters/KurtWagner/animations.rpy
   source_line: 63
@@ -816,25 +864,25 @@ values:
   source_line: 547
 - name: texted_with_Player
   source_file: game/characters/JeanGrey/events/sandbox/random/texting.rpy
-  source_line: 864
+  source_line: 840
 - name: throat_penetrated
   source_file: game/characters/Rogue/interactions/sex/reactions/deepthroat.rpy
   source_line: 7
 - name: told_about_JeanGrey
   source_file: game/characters/LauraKinney/events/relationship/disclosing.rpy
-  source_line: 238
+  source_line: 229
 - name: told_about_LauraKinney
   source_file: game/characters/JeanGrey/events/relationship/disclosing.rpy
-  source_line: 272
+  source_line: 278
 - name: told_about_Rogue
   source_file: game/characters/JeanGrey/events/relationship/disclosing.rpy
-  source_line: 217
+  source_line: 223
 - name: told_Player_loves_them
   source_file: game/characters/JeanGrey/interactions/flirting.rpy
   source_line: 11
 - name: told_wants_multiple_partners
   source_file: game/characters/JeanGrey/events/relationship/cheating/aftermath.rpy
-  source_line: 574
+  source_line: 547
 - name: took_virginity
   source_file: game/characters/JeanGrey/events/relationship/first_sex.rpy
   source_line: 664
@@ -846,19 +894,25 @@ values:
   source_line: 8
 - name: touch_pussy
   source_file: game/characters/Rogue/interactions/temp.rpy
-  source_line: 1209
+  source_line: 1075
 - name: touch_pussy_over_clothes
   source_file: game/characters/Rogue/interactions/temp.rpy
-  source_line: 1237
+  source_line: 1101
 - name: trained
   source_file: game/characters/LauraKinney/events/sandbox/random/texting.rpy
-  source_line: 426
+  source_line: 415
 - name: trained_with_Player
   source_file: game/characters/JeanGrey/events/sandbox/bedrooms/LauraKinney_training_disagreements.rpy
   source_line: 19
+- name: turned_down_activity_invite.training
+  source_file: game/characters/LauraKinney/events/sandbox/training/ch1/s2/first_training_session.rpy
+  source_line: 22
 - name: turned_down_ch1_s3_back_to_mall
   source_file: game/characters/LauraKinney/events/optional/ch1/s3/back_to_mall.rpy
   source_line: 5
+- name: unanswered_text
+  source_file: game/characters/KurtWagner/events/texting/Sunday_morning.rpy
+  source_line: 33
 - name: used_early_bird
   source_file: game/core/time/increment.py
   source_line: 199
@@ -870,10 +924,10 @@ values:
   source_line: 201
 - name: vagina_penetrated
   source_file: game/characters/Rogue/interactions/sex/reactions/finger_pussy.rpy
-  source_line: 39
+  source_line: 37
 - name: vibrator
   source_file: game/characters/Rogue/interactions/temp.rpy
-  source_line: 84
+  source_line: 80
 - name: vibrator_training_chose_high_second
   source_file: game/characters/LauraKinney/events/sandbox/special/vibrator_training.rpy
   source_line: 406
@@ -898,18 +952,21 @@ values:
 - name: vibrator_training_orgasmed_twice
   source_file: game/characters/LauraKinney/events/sandbox/special/vibrator_training.rpy
   source_line: 468
+- name: voiced_attention
+  source_file: game/core/friendships/attention.py
+  source_line: 399
 - name: was_warned_about_Player_power
   source_file: game/events/ch1/day_one.rpy
-  source_line: 1047
+  source_line: 1050
 - name: went_on_date
   source_file: game/characters/JeanGrey/events/sandbox/dates/first_date.rpy
-  source_line: 989
+  source_line: 992
 - name: went_on_date_with_Player
   source_file: game/characters/JeanGrey/events/quests/side/dating.rpy
   source_line: 13
 - name: witnessed_sexual
   source_file: game/core/friendships/intimacy.py
-  source_line: 107
+  source_line: 112
 - name: worked
   source_file: game/characters/CeciliaReyes/events/offers_work.rpy
-  source_line: 17
+  source_line: 19
