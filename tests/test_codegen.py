@@ -996,12 +996,15 @@ def test_codegen_cinematic_passes_show_characters_false_to_set_the_scene(
 
     assert (
         "$ set_the_scene(get_location(\"loc_XavierSchool_JeanGreyRoom\"), "
-        "greetings = False, show_Characters = False)"
+        "greetings = False, show_Characters = False, show_Party = False)"
     ) in output
-    # The cinematic slugline must also clear Present so a later
-    # add_Characters cannot re-render a stray NPC (show_Characters=False
-    # only suppresses rendering, it does not empty Location.Present).
-    assert "$ remove_everyone_but([], send_Offscreen = True)" in output
+    # The cinematic slugline must also send whoever is there offscreen:
+    # set_the_scene puts them in the stage slots, and the next redraw
+    # (add_Characters) shows them. remove_everyone_but cannot do it: its
+    # hide_Character returns for a sprite that is not showing, and it
+    # redraws the location with show_Characters on.
+    assert "$ send_Characters_Offscreen(Player.Location.Visible)" in output
+    assert "remove_everyone_but" not in output
 
 
 def test_codegen_phone_omits_show_characters_flag(

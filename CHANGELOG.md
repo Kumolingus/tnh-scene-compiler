@@ -16,6 +16,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
+- **A cinematic slugline opens on an empty stage again.** Whoever was in
+  the new location, or following the player, showed up on screen as soon as
+  the slugline ran: the clearing call added in 0.1.1 skipped every
+  character not already drawn, then redrew the location with everyone in
+  it. A cinematic slugline now compiles to `set_the_scene(…,
+  show_Characters = False, show_Party = False)` followed by
+  `send_Characters_Offscreen(Player.Location.Visible)`: they stay in that
+  location, offscreen, until a `[[show]]` or a line of theirs brings them
+  in.
 - **`[[record]]` and `[[set_personality]]` no longer stop the game.** They
   compiled to `History.add(…)` and `set_personality(…)`, which TNH has never
   had (0.9b or 0.9c), so the line raised `AttributeError` when it ran. They

@@ -930,22 +930,25 @@ def _emit_set_scene(
     emits a ``$ time_index = N`` assignment first so the background
     renders with the correct lighting / tint.
 
-    When ``clean_present`` is set (cinematic scenes), the codegen passes
-    ``show_Characters = False`` to ``set_the_scene`` AND follows it with
-    ``remove_everyone_but([], send_Offscreen = True)``. Both are needed:
+    When ``clean_present`` is set (cinematic scenes), the location opens
+    empty: the codegen passes ``show_Characters = False, show_Party =
+    False`` to ``set_the_scene`` AND follows it with
+    ``send_Characters_Offscreen(Player.Location.Visible)``
+    (``core/locations/characters.py``). Both are needed:
 
-    - ``show_Characters = False`` only suppresses *rendering*; it does
-      not empty ``Location.Present``. ``set_the_scene`` (and the
-      ``rebalance_Characters`` it runs while travelling) leaves
-      stray NPCs in ``Present``, so a later ``add_Characters`` re-renders
-      them — e.g. Jean popping into Rogue's announcement.
-    - ``remove_everyone_but([], send_Offscreen = True)`` empties
-      ``Present`` (it reads ``Location.Visible``, not the rendered set,
-      so it still finds the suppressed NPCs). The
-      ``send_Offscreen`` path goes through ``hide_Character`` rather than
-      ``remove_Characters``, so no ``set_Outfits(instant=False)`` re-dress
-      animation runs. ``show_Characters = False`` means nobody was drawn,
-      so the clear is also flash-free.
+    - ``set_the_scene`` draws nobody with both flags off (it draws the
+      slot holders when ``show_Characters or (show_Party and Party)``),
+      but it still puts whoever is present in the stage slots, so the
+      next redraw shows them: ``add_Characters`` redraws through
+      ``set_the_scene``. Without ``show_Party = False`` the player's
+      followers are moved along and drawn.
+    - ``send_Characters_Offscreen`` moves each of them offscreen at the
+      location, out of the slots and the party, whether or not their
+      sprite is showing. ``remove_everyone_but([], send_Offscreen = True)``,
+      emitted before, goes through ``hide_Character``, which returns at
+      once for a sprite that is not showing, then redraws the location
+      with ``show_Characters`` on: it drew the very characters it was
+      meant to clear.
 
     The cinematic then opts characters back in via ``[[show]]`` /
     ``[[say]]`` (``add_Characters``) — the documented "cinematic starts
@@ -954,14 +957,14 @@ def _emit_set_scene(
     lines: list[str] = []
     if time_index is not None:
         lines.append(f"{indent}$ time_index = {time_index}")
-    extra_args = ", show_Characters = False" if clean_present else ""
+    extra_args = ", show_Characters = False, show_Party = False" if clean_present else ""
     lines.append(
         f"{indent}$ set_the_scene(get_location(\"{location_id}\"), "
         f"greetings = False{extra_args})",
     )
     if clean_present:
         lines.append(
-            f"{indent}$ remove_everyone_but([], send_Offscreen = True)",
+            f"{indent}$ send_Characters_Offscreen(Player.Location.Visible)",
         )
     return lines
 
@@ -1352,8 +1355,8 @@ def _emit_body(
 
     ``clean_present_on_set_scene`` is threaded the same way: cinematic
     scenes set it so every ``set_the_scene`` (slugline mid-scene) is
-    followed by a ``remove_everyone_but([], send_Offscreen = True)`` call
-    that empties ``Location.Present`` (see :func:`_emit_set_scene`).
+    followed by a ``send_Characters_Offscreen(Player.Location.Visible)``
+    call that clears the stage (see :func:`_emit_set_scene`).
 
     ``use_cinematic_fx`` causes ``[[fx name()]]`` to emit the
     ``cinematic_`` prefixed label variant when one exists.

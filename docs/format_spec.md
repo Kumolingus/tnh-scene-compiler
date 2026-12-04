@@ -1065,7 +1065,8 @@ label my_mod_dialogue_jeangrey_greeting:
     $ ongoing_Event = True
     $ _scene_state = dict(getattr(my_mod_runtime, 'scene_state', None) or {})
 
-    $ set_the_scene(get_location("XavierSchool.JeanGreyRoom"), greetings = False, show_Characters = False)
+    $ set_the_scene(get_location("XavierSchool.JeanGreyRoom"), greetings = False, show_Characters = False, show_Party = False)
+    $ send_Characters_Offscreen(Player.Location.Visible)
 
     "She sits on her bed and sighs."
     ch_JeanGrey "Hey [player.petname], you awake?"
